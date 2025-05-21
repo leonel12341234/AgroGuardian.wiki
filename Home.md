@@ -43,3 +43,13 @@ Formularios simples y accesibles
 Identidad visual coherente con el ámbito agropecuario
 
 No se detectaron errores graves ni problemas de usabilidad.
+
+## ✅ Verificación del diseño de base de datos
+
+| Criterio                          | Resultado | Comentario                                            |
+|----------------------------------|-----------|-------------------------------------------------------|
+| Redundancia de datos             | ❌         | No hay información repetida innecesariamente         |
+| Relaciones clave definidas       | ✅         | Las FK están correctamente definidas                 |
+| Tipos de datos adecuados         | ✅         | Capacidad y ocupación son enteros                    |
+| Normalización (hasta 3FN)        | ✅         | La base está normalizada correctamente               |
+| Nombres de tablas y columnas     | ✅         | Claros, coherentes y representativos                 |
