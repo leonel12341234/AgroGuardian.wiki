@@ -26,3 +26,20 @@ Desarrollar una aplicación web profesional que permita a productores agropecuar
 | 8  | Visualización de estado en gráfico                | ✅       |
 | 9  | Historial de cargas anteriores                    | ✅       |
 | 10 | Interfaz responsive para PC y móvil               | ✅       |
+
+
+## ✅ Revisión entre pares de mockups
+
+Los mockups fueron revisados por los integrantes del equipo, simulando el recorrido del usuario dentro del sistema. Se validaron:
+
+Navegación fluida entre pantallas
+
+Posicionamiento lógico de botones
+
+Jerarquía visual clara
+
+Formularios simples y accesibles
+
+Identidad visual coherente con el ámbito agropecuario
+
+No se detectaron errores graves ni problemas de usabilidad.
