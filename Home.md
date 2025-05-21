@@ -14,3 +14,15 @@ Desarrollar una aplicación web profesional que permita a productores agropecuar
 
 ✔️ El sistema es útil y responde a una necesidad real del sector agropecuario.
 
+| Nº | Funcionalidad                                      | Validado |
+|----|---------------------------------------------------|----------|
+| 1  | Registro de usuario                               | ✅       |
+| 2  | Inicio de sesión con validación                   | ✅       |
+| 3  | Cierre de sesión                                  | ✅       |
+| 4  | Registro de silo con tipo de grano                | ✅       |
+| 5  | Ingreso de capacidad y ocupación                  | ✅       |
+| 6  | Cálculo automático de porcentaje de ocupación     | ✅       |
+| 7  | Estimación del valor según mercado                | ✅       |
+| 8  | Visualización de estado en gráfico                | ✅       |
+| 9  | Historial de cargas anteriores                    | ✅       |
+| 10 | Interfaz responsive para PC y móvil               | ✅       |
