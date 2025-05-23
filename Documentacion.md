@@ -1,3 +1,5 @@
+# Primer boceto de diagrama de base de datos (DER)
+
 ## Tabla usuarios
 
 | Campo         | Tipo        | Clave | Comentario                    |
