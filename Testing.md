@@ -10,7 +10,7 @@ Desarrollar una aplicación web profesional que permita a productores agropecuar
 
 ✔️ Los objetivos están claramente definidos.
 
-✔️ Son alcanzables con los recursos disponibles (Python, Flask, SQLite/MySQL, HTML/CSS).
+✔️ Son alcanzables con los recursos disponibles (Python, SQLite/MySQL, HTML/CSS).
 
 ✔️ El sistema es útil y responde a una necesidad real del sector agropecuario.
 
@@ -28,9 +28,9 @@ Desarrollar una aplicación web profesional que permita a productores agropecuar
 | 10 | Interfaz responsive para PC y móvil               | ✅       |
 
 
-## ✅ Revisión entre pares de mockups
+## ✅ Revisión de presentación visual de un diseño
 
-Los mockups fueron revisados por los integrantes del equipo, simulando el recorrido del usuario dentro del sistema. Se validaron:
+ revisamos lo que tenemos hasata ahora  por los integrantes del equipo, simulando el recorrido del usuario dentro del sistema. Se validaron:
 
 Navegación fluida entre pantallas
 
