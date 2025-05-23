@@ -31,6 +31,7 @@
 | fecha         | DATETIME  |       | Fecha y hora de la carga                |
 
 
+```
 USUARIOS
 ┌──────────────┐
 │ id (PK)      │
@@ -57,3 +58,4 @@ CARGAS                          │
 │ precio       │
 │ fecha        │
 └──────────────┘
+```
