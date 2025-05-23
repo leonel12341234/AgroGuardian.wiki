@@ -30,6 +30,7 @@
 | precio_actual | FLOAT     |       | Precio estimado por tonelada (opcional) |
 | fecha         | DATETIME  |       | Fecha y hora de la carga                |
 
+Diagrama
 
 ```
 USUARIOS
