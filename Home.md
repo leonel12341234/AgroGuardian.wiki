@@ -1,30 +1,40 @@
 
-# 🌾 AgroGuardian
-Sistema de gestión inteligente de silos agrícolas
+# 🌾AgroGuardian
+Gestión inteligente de silos agrícolas
 
-## Introducción
-AgroGuardian es una aplicación web destinada a modernizar la gestión del almacenamiento de granos en silos, permitiendo a productores agropecuarios monitorear sus recursos de forma simple, visual y eficiente.
+##  Fundamentación
+En el contexto del agro argentino, los productores almacenan grandes cantidades de granos en silos metálicos, pero muchas veces sin herramientas digitales que permitan registrar y monitorear de forma ordenada y precisa lo almacenado.
 
-El sistema incluye funcionalidades como:
+AgroGuardian surge como una solución web moderna que digitaliza la gestión de silos, permitiendo controlar capacidad, ocupación, tipo de grano, valor estimado en el mercado, historial de cargas y tareas de mantenimiento. De esta manera, el productor puede tomar decisiones informadas y tener mayor control de sus recursos desde cualquier lugar.
 
-Registro e inicio de sesión de usuarios
+El proyecto también forma parte del trabajo integrador de 6° año de la especialidad en informática, articulando diseño, desarrollo, documentación y testing.
 
-Alta de silos con tipo de grano, capacidad y ocupación
+## Temática
+Tecnología aplicada al agro
 
-Visualización gráfica de la ocupación actual
+Digitalización de procesos rurales
 
-Estimaciones de valor económico de lo almacenado
+Visualización de datos para la toma de decisiones
 
-Historial completo de cargas
+## Problema a resolver
+Actualmente muchos productores agropecuarios:
 
-## Fundamentación
-El sector agropecuario argentino gestiona grandes volúmenes de producción, y una parte fundamental de esa tarea es el almacenamiento. Sin embargo, muchos productores aún dependen de métodos manuales o desorganizados para registrar qué se guarda, cuánto hay, y cuál es su valor estimado.
+No tienen un sistema unificado para registrar sus silos.
 
-AgroGuardian surge como una solución digital que busca mejorar este proceso. Con esta app, el productor podrá tener control total sobre sus silos, acceder a información crítica desde cualquier dispositivo, y tomar decisiones basadas en datos claros y centralizados.
+Desconocen cuánto están usando o cuánto vale lo almacenado.
 
-El proyecto también permite desarrollar competencias técnicas como modelado de base de datos, desarrollo web, documentación, testing y trabajo colaborativo con herramientas actuales como GitHub.
+Pierden información de cosechas anteriores.
+
+Dependen de registros manuales o poco confiables.
+
+AgroGuardian busca resolver esta falta de organización y visualización con una aplicación accesible, moderna y útil.
 
 ## 👥 Integrantes
 Leonel Soto
 
 Dylan Cabrera
+
+## 💻 Plataforma elegida
+Aplicación Web: Desarrollo con Python Flask, HTML, CSS y base de datos MySQL 
+
+(Opcional a futuro) App mobile como versión secundaria.
