@@ -1,26 +1,30 @@
 
 # 🌾 AgroGuardian
+Sistema de gestión inteligente de silos agrícolas
 
-### Sistema de gestión inteligente de silos
+## Introducción
+AgroGuardian es una aplicación web destinada a modernizar la gestión del almacenamiento de granos en silos, permitiendo a productores agropecuarios monitorear sus recursos de forma simple, visual y eficiente.
 
-##  Introducción
-### AgroGuardian es una aplicación web diseñada para asistir a productores agropecuarios en la gestión digital de silos de almacenamiento de granos.
-### El sistema permite registrar y visualizar información clave como:
+El sistema incluye funcionalidades como:
 
-Tipo de grano almacenado
+Registro e inicio de sesión de usuarios
 
-Capacidad y ocupación del silo
+Alta de silos con tipo de grano, capacidad y ocupación
 
-Estimaciones de valor de mercado
+Visualización gráfica de la ocupación actual
 
-Historial de cargas y movimientos
+Estimaciones de valor económico de lo almacenado
 
-### Además, incorpora gráficos para facilitar el monitoreo y permite mantener un historial organizado de cada silo.
+Historial completo de cargas
 
-### Este proyecto se desarrolla como trabajo final integrador de la especialidad en informática de 6° año PROA Río Tercero.
+## Fundamentación
+El sector agropecuario argentino gestiona grandes volúmenes de producción, y una parte fundamental de esa tarea es el almacenamiento. Sin embargo, muchos productores aún dependen de métodos manuales o desorganizados para registrar qué se guarda, cuánto hay, y cuál es su valor estimado.
+
+AgroGuardian surge como una solución digital que busca mejorar este proceso. Con esta app, el productor podrá tener control total sobre sus silos, acceder a información crítica desde cualquier dispositivo, y tomar decisiones basadas en datos claros y centralizados.
+
+El proyecto también permite desarrollar competencias técnicas como modelado de base de datos, desarrollo web, documentación, testing y trabajo colaborativo con herramientas actuales como GitHub.
 
 ## 👥 Integrantes
+Leonel Soto
 
-### Leonel Soto
-
-### Dylan Cabrera
+Dylan Cabrera
