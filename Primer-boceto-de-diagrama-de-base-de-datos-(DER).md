@@ -28,29 +28,3 @@
 | precio_actual | FLOAT     |       | Precio estimado por tonelada (opcional) |
 | fecha         | DATETIME  |       | Fecha y hora de la carga                |
 
-USUARIOS
-┌─────────────┐
-│ id (PK)     │
-│ username    │
-│ password    │
-└────┬────────┘
-     │ 1
-     ▼
-SILOS
-┌─────────────┐
-│ id (PK)     │
-│ user_id (FK)◄───────────────┐
-│ tipo_grano  │               │
-│ capacidad   │               │
-│ ubicacion   │               │
-└────┬────────┘               │
-     │ 1                      │
-     ▼                        │
-CARGAS                        │
-┌─────────────┐               │
-│ id (PK)     │               │
-│ silo_id (FK)◄───────────────┘
-│ ocupacion   │
-│ precio      │
-│ fecha       │
-└─────────────┘
