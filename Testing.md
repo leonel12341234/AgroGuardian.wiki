@@ -22,5 +22,5 @@ Desarrollar una aplicación web profesional que permita a productores agropecuar
 | Visualización en gráfico     | Que el gráfico refleje los datos cargados                |
 | Historial de cargas          | Que muestre todas las entradas correctamente ordenadas   |
 | Seguridad de contraseñas     | Que estén hasheadas y no en texto plano                  |
-| Responsividad del diseño     | Que se vea bien en PC, tablet y celular                  |
+|  diseño     | Que se vea bien en PC, tablet y celular                                   |
 | Base de datos (estructura)   | Que no haya datos duplicados o huérfanos                 |
