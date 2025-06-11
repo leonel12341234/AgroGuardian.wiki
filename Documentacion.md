@@ -5,7 +5,7 @@
 | Campo         | Tipo        | Clave | Comentario                    |
 |---------------|-------------|-------|-------------------------------|
 | id            | INT         | PK    | Identificador único           |
-| username      | VARCHAR(50) |       | Nombre de usuario             |
+| Gmail      | VARCHAR(50) |       | Nombre de usuario             |
 | password_hash | TEXT        |       | Contraseña en hash seguro     |
 
 
