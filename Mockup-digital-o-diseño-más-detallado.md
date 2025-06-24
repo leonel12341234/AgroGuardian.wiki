@@ -1,0 +1,5 @@
+![Login](https://github.com/user-attachments/assets/cfd342d6-a8e4-42df-a150-edbf496dace0)
+![index](https://github.com/user-attachments/assets/faec806a-e5fb-44cb-b4a9-4716c3127d5b)
+![analizador](https://github.com/user-attachments/assets/e275d791-716b-4dff-8e42-669799c8fd61)
+![Historial](https://github.com/user-attachments/assets/d620fa6b-a752-41ba-8acc-1de472c9879b)
+![Registrer](https://github.com/user-attachments/assets/6863a22f-c896-4a97-8a98-2df1fd706957)
