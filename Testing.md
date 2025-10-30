@@ -24,3 +24,8 @@ Desarrollar una aplicación web profesional que permita a productores agropecuar
 | Seguridad de contraseñas     | Que estén hasheadas y no en texto plano                  |
 |  diseño     | Que se vea bien en PC, tablet y celular                                   |
 | Base de datos (estructura)   | Que no haya datos duplicados o huérfanos                 |
+
+
+### Hoja de Calculo con la planilla de testing:
+
+[###](https://docs.google.com/spreadsheets/d/1MmLWtL18ztWKDWfX9qCohfkOtHGDn7FU_jHK1Cmr8Po/edit?usp=sharing)
