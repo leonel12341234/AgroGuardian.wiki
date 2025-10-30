@@ -28,4 +28,4 @@ Desarrollar una aplicación web profesional que permita a productores agropecuar
 
 ### Hoja de Calculo con la planilla de testing:
 
-[###](https://docs.google.com/spreadsheets/d/1MmLWtL18ztWKDWfX9qCohfkOtHGDn7FU_jHK1Cmr8Po/edit?usp=sharing)
+[Hoja de Calculo](https://docs.google.com/spreadsheets/d/1MmLWtL18ztWKDWfX9qCohfkOtHGDn7FU_jHK1Cmr8Po/edit?usp=sharing)
