@@ -1,0 +1,3 @@
+Este informe técnico constituye la culminación de nuestra investigación y desarrollo del proyecto “AgroGuardian”, realizado en el marco de la tesina de fin de año en la especialidad de informática. A lo largo de este documento, presentamos los objetivos, la metodología empleada, los resultados obtenidos y el análisis final del sistema web para la gestión inteligente de silos.
+
+Te invitamos a consultar el informe completo en el siguiente enlace: [Informe final tesina](https://docs.google.com/document/d/1PlAg_OK6zR6J5dXPL3SZTXo6CTXvUtffzPMV6LA380o/edit?usp=sharing&utm_source=chatgpt.com)
